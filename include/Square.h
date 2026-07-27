@@ -4,13 +4,12 @@
 
 class Square : public Shape
 {
-private:
-    double side;
-
 public:
-    Square(double s);
-
+    explicit Square(double side);
     double area() const override;
     double perimeter() const override;
     void display() const override;
+
+private:
+    double side;
 };
