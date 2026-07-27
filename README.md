@@ -7,7 +7,7 @@
 A polished console-based C++ application that demonstrates core OOP concepts while helping users calculate the area and perimeter of several geometric shapes.
 
 ![C++](https://img.shields.io/badge/C%2B%2B-17-blue?style=for-the-badge&logo=cplusplus)
-![OOP](https://img.shields.io/badge/Object-Oriented%20Programming-✔-success?style=for-the-badge)
+![OOP](https://img.shields.io/badge/Object-Oriented%20Programming-Yes-success?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-lightgrey?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge)
